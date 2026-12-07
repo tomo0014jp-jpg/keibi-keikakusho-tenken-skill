@@ -1,0 +1,5 @@
+name: "keibi_keikakusho_tenken"
+title: "警備計画書の点検"
+description: "警備計画書のファイルを渡されて点検を頼まれたときに、本文・警備時間の一覧・配置表の日付・曜日・時間・人数・名称を照らし合わせ、誤字・条番号の抜け・呼び方のゆれを探して一覧で報告する手順。"
+category: "Work and knowledge"
+include_in_prompt: true
